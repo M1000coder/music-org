@@ -2,7 +2,10 @@
 
 ![Velvet Frequency hero](assets/hero.svg)
 
-**Songs that land, mixes that breathe, releases that travel.**
+**Composition, arrangement, mixing and release — each stage has a specialist.**
+
+> Proof: 19 named agents from Hook Hunter to Lyric support, a Verifier for credits/rights checks, and exports for Grok, Claude Code, ChatGPT, Gemini, Cursor, MCP and CrewAI.
+> **Try it: open `index.html`, click Build plan on the sample mission, export to your platform.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
