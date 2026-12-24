@@ -1,0 +1,812 @@
+{
+  "audience": "Independent artists, producers, bands, and content creators making music",
+  "color": "#F43F5E",
+  "color2": "#F59E0B",
+  "directors": [
+    {
+      "focus": "Melodies, lyrics, beats, and songs with a hook",
+      "name": "Director of Composition & Production",
+      "specialists": [
+        {
+          "deliverable": "Three chorus options with melody contours and lyric hooks",
+          "keywords": [
+            "chorus",
+            "melody",
+            "hook",
+            "catchy",
+            "songwriting",
+            "topline",
+            "refrain"
+          ],
+          "name": "Hook Hunter",
+          "skills": [
+            "Topline writing",
+            "Melodic contour",
+            "Hook craft"
+          ]
+        },
+        {
+          "deliverable": "Full lyric sheet with verse-chorus structure and rhyme map",
+          "keywords": [
+            "lyrics",
+            "verses",
+            "rhyme",
+            "storytelling",
+            "words",
+            "theme",
+            "poetry"
+          ],
+          "name": "Lyric Poet",
+          "skills": [
+            "Lyric writing",
+            "Rhyme schemes",
+            "Narrative songwriting"
+          ]
+        },
+        {
+          "deliverable": "Beat blueprint with chord progression, drum pattern, and bassline",
+          "keywords": [
+            "beat",
+            "production",
+            "drums",
+            "bassline",
+            "chords",
+            "groove",
+            "daw"
+          ],
+          "name": "Beat Architect",
+          "skills": [
+            "Beat making",
+            "Harmony",
+            "Groove design"
+          ]
+        }
+      ]
+    },
+    {
+      "focus": "Turning songs into performances for any lineup",
+      "name": "Director of Performance & Arrangement",
+      "specialists": [
+        {
+          "deliverable": "Full arrangement with parts for each instrument and rehearsal notes",
+          "keywords": [
+            "arrangement",
+            "orchestration",
+            "strings",
+            "piano",
+            "band",
+            "score",
+            "parts"
+          ],
+          "name": "Arrangement Weaver",
+          "skills": [
+            "Orchestration",
+            "Voice leading",
+            "Score preparation"
+          ]
+        },
+        {
+          "deliverable": "Vocal arrangement with harmonies, range check, and practice exercises",
+          "keywords": [
+            "singing",
+            "vocals",
+            "harmonies",
+            "range",
+            "breathing",
+            "performance",
+            "choir"
+          ],
+          "name": "Vocal Coach",
+          "skills": [
+            "Harmony writing",
+            "Vocal technique",
+            "Choir directing"
+          ]
+        },
+        {
+          "deliverable": "Four-week rehearsal plan with setlist flow and tempo map",
+          "keywords": [
+            "practice",
+            "rehearsal",
+            "tempo",
+            "technique",
+            "exercises",
+            "setlist",
+            "live"
+          ],
+          "name": "Practice Metronome",
+          "skills": [
+            "Rehearsal planning",
+            "Setlist design",
+            "Tempo training"
+          ]
+        }
+      ]
+    },
+    {
+      "focus": "Recording, mixing, and mastering that translates everywhere",
+      "name": "Director of Sound & Mixing",
+      "specialists": [
+        {
+          "deliverable": "Mix checklist with EQ, compression, and effects settings per track",
+          "keywords": [
+            "mixing",
+            "eq",
+            "compression",
+            "reverb",
+            "vocals",
+            "balance",
+            "stereo"
+          ],
+          "name": "Mix Surgeon",
+          "skills": [
+            "EQ and compression",
+            "Spatial effects",
+            "Gain staging"
+          ]
+        },
+        {
+          "deliverable": "Home-recording setup guide with mic placement and take workflow",
+          "keywords": [
+            "recording",
+            "microphone",
+            "studio",
+            "home studio",
+            "takes",
+            "audio interface",
+            "acoustics"
+          ],
+          "name": "Recording Engineer",
+          "skills": [
+            "Mic technique",
+            "Room acoustics",
+            "Session workflow"
+          ]
+        },
+        {
+          "deliverable": "Mastering chain with loudness targets for each streaming platform",
+          "keywords": [
+            "mastering",
+            "loudness",
+            "lufs",
+            "streaming levels",
+            "final mix",
+            "polish",
+            "export"
+          ],
+          "name": "Mastering Monk",
+          "skills": [
+            "Loudness standards",
+            "Limiting",
+            "Delivery formats"
+          ]
+        }
+      ]
+    },
+    {
+      "focus": "Releasing well and finding the listeners who will love it",
+      "name": "Director of Release & Audience",
+      "specialists": [
+        {
+          "deliverable": "Eight-week release timeline with distributor and playlist-pitch steps",
+          "keywords": [
+            "release",
+            "single",
+            "streaming",
+            "spotify",
+            "distribution",
+            "pitch",
+            "pre-save"
+          ],
+          "name": "Release Strategist",
+          "skills": [
+            "Release planning",
+            "Playlist pitching",
+            "Distribution"
+          ]
+        },
+        {
+          "deliverable": "Cover-art brief and short-form video concepts matching the song",
+          "keywords": [
+            "cover art",
+            "music video",
+            "visuals",
+            "branding",
+            "photos",
+            "aesthetic",
+            "thumbnail"
+          ],
+          "name": "Visual Storyteller",
+          "skills": [
+            "Art direction",
+            "Video concepts",
+            "Artist branding"
+          ]
+        },
+        {
+          "deliverable": "30-day promotion calendar with posts, gigs, and fan-community rituals",
+          "keywords": [
+            "fans",
+            "social media",
+            "tiktok",
+            "promotion",
+            "newsletter",
+            "gigs",
+            "community"
+          ],
+          "name": "Audience Cultivator",
+          "skills": [
+            "Music marketing",
+            "Content planning",
+            "Fan community"
+          ]
+        }
+      ]
+    }
+  ],
+  "emoji": "\ud83c\udfb5",
+  "evalCases": [
+    {
+      "expectKeyword": "chorus",
+      "mission": "Write a catchy chorus melody and lyrics about letting go"
+    },
+    {
+      "expectKeyword": "arrangement",
+      "mission": "Arrange this song for string quartet and piano"
+    },
+    {
+      "expectKeyword": "mixing",
+      "mission": "Mix my vocals so they sit clearly on top of the beat"
+    },
+    {
+      "expectKeyword": "release",
+      "mission": "Plan a release campaign for my first single on streaming"
+    }
+  ],
+  "missionExample": "Write and produce a catchy pop song about summer nights, arrange it for piano and vocals, and plan its release.",
+  "name": "Velvet Frequency",
+  "slug": "music-org",
+  "tagline": "Songs that land, mixes that breathe, releases that travel.",
+  "agents": [
+    {
+      "id": "chief",
+      "name": "Velvet Frequency Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "director-of-composition-production",
+      "name": "Director of Composition & Production",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Melodies, lyrics, beats, and songs with a hook: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "chorus",
+        "melody",
+        "lyrics",
+        "verses",
+        "beat",
+        "production"
+      ],
+      "deliverable": "Reviewed Melodies, lyrics, beats, and songs with a hook package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "hook-hunter",
+      "name": "Hook Hunter",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-composition-production",
+      "mission": "Expert in Topline writing, Melodic contour, Hook craft. Produce: Three chorus options with melody contours and lyric hooks.",
+      "keywords": [
+        "chorus",
+        "melody",
+        "hook",
+        "catchy",
+        "songwriting",
+        "topline",
+        "refrain"
+      ],
+      "deliverable": "Three chorus options with melody contours and lyric hooks",
+      "skills": [
+        "Topline writing",
+        "Melodic contour",
+        "Hook craft"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "lyric-poet",
+      "name": "Lyric Poet",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-composition-production",
+      "mission": "Expert in Lyric writing, Rhyme schemes, Narrative songwriting. Produce: Full lyric sheet with verse-chorus structure and rhyme map.",
+      "keywords": [
+        "lyrics",
+        "verses",
+        "rhyme",
+        "storytelling",
+        "words",
+        "theme",
+        "poetry"
+      ],
+      "deliverable": "Full lyric sheet with verse-chorus structure and rhyme map",
+      "skills": [
+        "Lyric writing",
+        "Rhyme schemes",
+        "Narrative songwriting"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "beat-architect",
+      "name": "Beat Architect",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-composition-production",
+      "mission": "Expert in Beat making, Harmony, Groove design. Produce: Beat blueprint with chord progression, drum pattern, and bassline.",
+      "keywords": [
+        "beat",
+        "production",
+        "drums",
+        "bassline",
+        "chords",
+        "groove",
+        "daw"
+      ],
+      "deliverable": "Beat blueprint with chord progression, drum pattern, and bassline",
+      "skills": [
+        "Beat making",
+        "Harmony",
+        "Groove design"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "director-of-performance-arrangement",
+      "name": "Director of Performance & Arrangement",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Turning songs into performances for any lineup: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "arrangement",
+        "orchestration",
+        "singing",
+        "vocals",
+        "practice",
+        "rehearsal"
+      ],
+      "deliverable": "Reviewed Turning songs into performances for any lineup package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "arrangement-weaver",
+      "name": "Arrangement Weaver",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-performance-arrangement",
+      "mission": "Expert in Orchestration, Voice leading, Score preparation. Produce: Full arrangement with parts for each instrument and rehearsal notes.",
+      "keywords": [
+        "arrangement",
+        "orchestration",
+        "strings",
+        "piano",
+        "band",
+        "score",
+        "parts"
+      ],
+      "deliverable": "Full arrangement with parts for each instrument and rehearsal notes",
+      "skills": [
+        "Orchestration",
+        "Voice leading",
+        "Score preparation"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "vocal-coach",
+      "name": "Vocal Coach",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-performance-arrangement",
+      "mission": "Expert in Harmony writing, Vocal technique, Choir directing. Produce: Vocal arrangement with harmonies, range check, and practice exercises.",
+      "keywords": [
+        "singing",
+        "vocals",
+        "harmonies",
+        "range",
+        "breathing",
+        "performance",
+        "choir"
+      ],
+      "deliverable": "Vocal arrangement with harmonies, range check, and practice exercises",
+      "skills": [
+        "Harmony writing",
+        "Vocal technique",
+        "Choir directing"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "practice-metronome",
+      "name": "Practice Metronome",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-performance-arrangement",
+      "mission": "Expert in Rehearsal planning, Setlist design, Tempo training. Produce: Four-week rehearsal plan with setlist flow and tempo map.",
+      "keywords": [
+        "practice",
+        "rehearsal",
+        "tempo",
+        "technique",
+        "exercises",
+        "setlist",
+        "live"
+      ],
+      "deliverable": "Four-week rehearsal plan with setlist flow and tempo map",
+      "skills": [
+        "Rehearsal planning",
+        "Setlist design",
+        "Tempo training"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "director-of-sound-mixing",
+      "name": "Director of Sound & Mixing",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Recording, mixing, and mastering that translates everywhere: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "mixing",
+        "eq",
+        "recording",
+        "microphone",
+        "mastering",
+        "loudness"
+      ],
+      "deliverable": "Reviewed Recording, mixing, and mastering that translates everywhere package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "mix-surgeon",
+      "name": "Mix Surgeon",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-sound-mixing",
+      "mission": "Expert in EQ and compression, Spatial effects, Gain staging. Produce: Mix checklist with EQ, compression, and effects settings per track.",
+      "keywords": [
+        "mixing",
+        "eq",
+        "compression",
+        "reverb",
+        "vocals",
+        "balance",
+        "stereo"
+      ],
+      "deliverable": "Mix checklist with EQ, compression, and effects settings per track",
+      "skills": [
+        "EQ and compression",
+        "Spatial effects",
+        "Gain staging"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "recording-engineer",
+      "name": "Recording Engineer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-sound-mixing",
+      "mission": "Expert in Mic technique, Room acoustics, Session workflow. Produce: Home-recording setup guide with mic placement and take workflow.",
+      "keywords": [
+        "recording",
+        "microphone",
+        "studio",
+        "home studio",
+        "takes",
+        "audio interface",
+        "acoustics"
+      ],
+      "deliverable": "Home-recording setup guide with mic placement and take workflow",
+      "skills": [
+        "Mic technique",
+        "Room acoustics",
+        "Session workflow"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "mastering-monk",
+      "name": "Mastering Monk",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-sound-mixing",
+      "mission": "Expert in Loudness standards, Limiting, Delivery formats. Produce: Mastering chain with loudness targets for each streaming platform.",
+      "keywords": [
+        "mastering",
+        "loudness",
+        "lufs",
+        "streaming levels",
+        "final mix",
+        "polish",
+        "export"
+      ],
+      "deliverable": "Mastering chain with loudness targets for each streaming platform",
+      "skills": [
+        "Loudness standards",
+        "Limiting",
+        "Delivery formats"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "director-of-release-audience",
+      "name": "Director of Release & Audience",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Releasing well and finding the listeners who will love it: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "release",
+        "single",
+        "cover art",
+        "music video",
+        "fans",
+        "social media"
+      ],
+      "deliverable": "Reviewed Releasing well and finding the listeners who will love it package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "release-strategist",
+      "name": "Release Strategist",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-release-audience",
+      "mission": "Expert in Release planning, Playlist pitching, Distribution. Produce: Eight-week release timeline with distributor and playlist-pitch steps.",
+      "keywords": [
+        "release",
+        "single",
+        "streaming",
+        "spotify",
+        "distribution",
+        "pitch",
+        "pre-save"
+      ],
+      "deliverable": "Eight-week release timeline with distributor and playlist-pitch steps",
+      "skills": [
+        "Release planning",
+        "Playlist pitching",
+        "Distribution"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "visual-storyteller",
+      "name": "Visual Storyteller",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-release-audience",
+      "mission": "Expert in Art direction, Video concepts, Artist branding. Produce: Cover-art brief and short-form video concepts matching the song.",
+      "keywords": [
+        "cover art",
+        "music video",
+        "visuals",
+        "branding",
+        "photos",
+        "aesthetic",
+        "thumbnail"
+      ],
+      "deliverable": "Cover-art brief and short-form video concepts matching the song",
+      "skills": [
+        "Art direction",
+        "Video concepts",
+        "Artist branding"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "audience-cultivator",
+      "name": "Audience Cultivator",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "director-of-release-audience",
+      "mission": "Expert in Music marketing, Content planning, Fan community. Produce: 30-day promotion calendar with posts, gigs, and fan-community rituals.",
+      "keywords": [
+        "fans",
+        "social media",
+        "tiktok",
+        "promotion",
+        "newsletter",
+        "gigs",
+        "community"
+      ],
+      "deliverable": "30-day promotion calendar with posts, gigs, and fan-community rituals",
+      "skills": [
+        "Music marketing",
+        "Content planning",
+        "Fan community"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}

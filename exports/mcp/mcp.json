@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "music-org": {
+      "command": "node",
+      "args": [
+        "exports/mcp/server.mjs"
+      ]
+    }
+  }
+}
